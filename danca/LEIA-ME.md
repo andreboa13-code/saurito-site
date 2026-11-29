@@ -7,4 +7,4 @@ Só a `festa` vai dentro da app (funciona sem internet); todas as outras vêm de
 - Gerar com `ferramentas/danca/folhas_danca.py <clipe.mp4> <danca> <repo>` (repo passos-v2): 10x10 fotogramas de 240x264,
   10 por segundo, fundo magenta recortado, pele pintada por raça. O script imprime pés/topo/centro.
 - **Dança nova** = pôr as 6 folhas aqui E acrescentar a linha `MEDIDAS` em `DancaFato.js` (app). Sem a linha a app não a usa.
-- **Ao refazer uma folha, usar um nome novo** (ex. `d1b`): a app guarda as imagens pelo endereço.
+- **Ao refazer uma folha, usar um nome novo** (ex. `d1b`) ou subir `VERSAO` em DancaFato.js: a app guarda as imagens pelo endereço.
