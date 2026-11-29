@@ -13,7 +13,7 @@
     {"id": "anuncio-fliperama", "titulo": {"pt-PT": "Fliperama do Saurito", "pt-BR": "Fliperama do Saurito", "en": "Saurito Arcade"}, "video": "anuncio-fliperama-v4.mp4", "capa": "anuncio-fliperama-v4.jpg", "dur": 10.21, "abre": "fliperama"},
     {"id": "anuncio-escama", "titulo": {"pt-PT": "MAISON ESCAMA", "pt-BR": "MAISON ESCAMA", "en": "MAISON ESCAMA"}, "video": "anuncio-escama-v4.mp4", "capa": "anuncio-escama-v4.jpg", "dur": 13.12, "abre": "loja:escama"},
     {"id": "anuncio-cauda", "titulo": {"pt-PT": "STREETTAIL", "pt-BR": "STREETTAIL", "en": "STREETTAIL"}, "video": "anuncio-cauda-v4.mp4", "capa": "anuncio-cauda-v4.jpg", "dur": 13.12, "abre": "loja:cauda"},
-    {"id": "anuncio-pegada", "titulo": {"pt-PT": "RASTOPATA", "pt-BR": "RASTOPATA", "en": "RASTOPATA"}, "video": "anuncio-pegada-v3.mp4", "capa": "anuncio-pegada-v3.jpg", "dur": 9.6, "abre": "loja:pegada"},
+    {"id": "anuncio-pegada", "titulo": {"pt-PT": "RASTOPATA", "pt-BR": "RASTOPATA", "en": "RASTOPATA"}, "video": "anuncio-pegada-v4.mp4", "capa": "anuncio-pegada-v4.jpg", "dur": 13.12, "abre": "loja:pegada"},
     {"id": "campanha-pe", "titulo": {"pt-PT": "Hoje, vai a pé", "pt-BR": "Hoje, vai a pé", "en": "Walk today"}, "video": "campanha-pe-v3.mp4", "capa": "campanha-pe-v3.jpg", "dur": 10.21},
     {"id": "campanha-agua", "titulo": {"pt-PT": "Fecha a torneira", "pt-BR": "Fecha a torneira", "en": "Turn off the tap"}, "video": "campanha-agua-v2.mp4", "capa": "campanha-agua-v2.jpg", "dur": 9.6},
     {"id": "campanha-lixo", "titulo": {"pt-PT": "Lixo no lixo", "pt-BR": "Lixo no lixo", "en": "Litter in the bin"}, "video": "campanha-lixo-v3.mp4", "capa": "campanha-lixo-v3.jpg", "dur": 10.21},
