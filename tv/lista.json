@@ -13,6 +13,12 @@
     {"id": "anuncio-pegada", "titulo": {"pt-PT": "RASTOPATA", "pt-BR": "RASTOPATA", "en": "RASTOPATA"}, "video": "anuncio-pegada-v2.mp4", "capa": "anuncio-pegada-v2.jpg", "dur": 9.6, "abre": "loja:pegada"},
     {"id": "campanha-pe", "titulo": {"pt-PT": "Hoje, vai a pé", "pt-BR": "Hoje, vai a pé", "en": "Walk today"}, "video": "campanha-pe-v2.mp4", "capa": "campanha-pe-v2.jpg", "dur": 9.6},
     {"id": "campanha-agua", "titulo": {"pt-PT": "Fecha a torneira", "pt-BR": "Fecha a torneira", "en": "Turn off the tap"}, "video": "campanha-agua-v2.mp4", "capa": "campanha-agua-v2.jpg", "dur": 9.6},
-    {"id": "campanha-lixo", "titulo": {"pt-PT": "Lixo no lixo", "pt-BR": "Lixo no lixo", "en": "Litter in the bin"}, "video": "campanha-lixo-v2.mp4", "capa": "campanha-lixo-v2.jpg", "dur": 9.6}
+    {"id": "campanha-lixo", "titulo": {"pt-PT": "Lixo no lixo", "pt-BR": "Lixo no lixo", "en": "Litter in the bin"}, "video": "campanha-lixo-v2.mp4", "capa": "campanha-lixo-v2.jpg", "dur": 9.6},
+    {"id": "piada-chinelo", "titulo": {"pt-PT": "Liga Contra o Chinelo", "pt-BR": "Liga Contra o Chinelo", "en": "Anti-Slipper League"}, "video": "piada-chinelo.mp4", "capa": "piada-chinelo.jpg", "dur": 13.6},
+    {"id": "piada-rabo", "titulo": {"pt-PT": "Sociedade Protetora dos Rabos", "pt-BR": "Sociedade Protetora dos Rabos", "en": "Tail Protection Society"}, "video": "piada-rabo.mp4", "capa": "piada-rabo.jpg", "dur": 13.6},
+    {"id": "piada-sol", "titulo": {"pt-PT": "Associação de Proteção aos Lagartos", "pt-BR": "Associação de Proteção aos Lagartos", "en": "Lizard Protection Association"}, "video": "piada-sol.mp4", "capa": "piada-sol.jpg", "dur": 13.6},
+    {"id": "piada-mosca", "titulo": {"pt-PT": "Ministério da Mosca", "pt-BR": "Ministério da Mosca", "en": "Ministry of Flies"}, "video": "piada-mosca.mp4", "capa": "piada-mosca.jpg", "dur": 13.6},
+    {"id": "piada-parede", "titulo": {"pt-PT": "Sindicato dos Lagartos de Parede", "pt-BR": "Sindicato dos Lagartos de Parede", "en": "Wall Lizards Union"}, "video": "piada-parede.mp4", "capa": "piada-parede.jpg", "dur": 13.6},
+    {"id": "piada-sofa", "titulo": {"pt-PT": "Centro de Reabilitação do Sofá", "pt-BR": "Centro de Reabilitação do Sofá", "en": "Couch Rehab Centre"}, "video": "piada-sofa.mp4", "capa": "piada-sofa.jpg", "dur": 13.6}
   ]
 }
