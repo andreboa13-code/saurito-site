@@ -15,6 +15,8 @@ A app lê `https://saurito.com/tv/lista.json` sempre que alguém abre a TV. Para
 Anúncios (intervalos, desde 29/11): lista `anuncios` em `lista.json`. Entre cada vídeo passa 1 anúncio (rodam). Cada um tem
 `dur` e `abre` (o que o botão do anúncio abre na app): `loja:zig`, `loja:escama`, `loja:cauda`, `loja:pegada`, `fliperama` ou
 `raspadinha`. Outros valores são ignorados (botão não aparece). Só coisas do jogo pagas com moscas, nunca o Plus nem dinheiro real.
+Campanhas de utilidade pública (`campanha-*`, sem `abre`, sem botão): mensagens boas da vida real (ir a pé, água, lixo).
+Nada de política, religião nem marcas reais. Gerador: `anuncio_campanha.py`.
 Geradores: `redes/videos/tv-saurito/anuncios/` (pasta do projeto).
 
 Regras: vídeos do Saurito (peluche, ou clipes de música aprovados pelo andre); nunca o selo nem o fecho da Play; ficheiros .mp4 até ~15 MB (o GitHub recusa >100 MB e cada visualização gasta dados a quem vê). Máximo 30 vídeos na lista.
