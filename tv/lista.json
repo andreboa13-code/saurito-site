@@ -11,7 +11,7 @@
   "anuncios": [
     {"id": "anuncio-zig", "titulo": {"pt-PT": "ZIGANDO", "pt-BR": "ZIGANDO", "en": "ZIGANDO"}, "video": "anuncio-zig-v5.mp4", "capa": "anuncio-zig-v5.jpg", "dur": 13.12, "abre": "loja:zig"},
     {"id": "anuncio-fliperama", "titulo": {"pt-PT": "Fliperama do Saurito", "pt-BR": "Fliperama do Saurito", "en": "Saurito Arcade"}, "video": "anuncio-fliperama-v4.mp4", "capa": "anuncio-fliperama-v4.jpg", "dur": 10.21, "abre": "fliperama"},
-    {"id": "anuncio-escama", "titulo": {"pt-PT": "MAISON ESCAMA", "pt-BR": "MAISON ESCAMA", "en": "MAISON ESCAMA"}, "video": "anuncio-escama-v5.mp4", "capa": "anuncio-escama-v5.jpg", "dur": 13.91, "abre": "loja:escama"},
+    {"id": "anuncio-escama", "titulo": {"pt-PT": "MAISON ESCAMA", "pt-BR": "MAISON ESCAMA", "en": "MAISON ESCAMA"}, "video": "anuncio-escama-v6.mp4", "capa": "anuncio-escama-v6.jpg", "dur": 13.91, "abre": "loja:escama"},
     {"id": "anuncio-cauda", "titulo": {"pt-PT": "STREETTAIL", "pt-BR": "STREETTAIL", "en": "STREETTAIL"}, "video": "anuncio-cauda-v4.mp4", "capa": "anuncio-cauda-v4.jpg", "dur": 13.12, "abre": "loja:cauda"},
     {"id": "anuncio-pegada", "titulo": {"pt-PT": "RASTOPATA", "pt-BR": "RASTOPATA", "en": "RASTOPATA"}, "video": "anuncio-pegada-v3.mp4", "capa": "anuncio-pegada-v3.jpg", "dur": 9.6, "abre": "loja:pegada"},
     {"id": "campanha-pe", "titulo": {"pt-PT": "Hoje, vai a pé", "pt-BR": "Hoje, vai a pé", "en": "Walk today"}, "video": "campanha-pe-v3.mp4", "capa": "campanha-pe-v3.jpg", "dur": 10.21},
