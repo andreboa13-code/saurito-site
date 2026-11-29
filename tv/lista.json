@@ -6,7 +6,7 @@
     {"id": "drip-do-saurito", "titulo": {"pt-PT": "Drip do Saurito", "pt-BR": "Drip do Saurito", "en": "Saurito's Drip"}, "video": "drip-do-saurito-v2.mp4", "capa": "drip-do-saurito-v2.jpg", "dur": 103.81}
   ],
   "anuncios": [
-    {"id": "anuncio-zig", "titulo": {"pt-PT": "ZIGANDO", "pt-BR": "ZIGANDO", "en": "ZIGANDO"}, "video": "anuncio-zig.mp4", "capa": "anuncio-zig.jpg", "dur": 8.0, "abre": "loja:zig"},
+    {"id": "anuncio-zig", "titulo": {"pt-PT": "ZIGANDO", "pt-BR": "ZIGANDO", "en": "ZIGANDO"}, "video": "anuncio-zig-v2.mp4", "capa": "anuncio-zig-v2.jpg", "dur": 11.5, "abre": "loja:zig"},
     {"id": "anuncio-fliperama", "titulo": {"pt-PT": "Fliperama do Saurito", "pt-BR": "Fliperama do Saurito", "en": "Saurito Arcade"}, "video": "anuncio-fliperama.mp4", "capa": "anuncio-fliperama.jpg", "dur": 8.0, "abre": "fliperama"},
     {"id": "anuncio-escama", "titulo": {"pt-PT": "MAISON ESCAMA", "pt-BR": "MAISON ESCAMA", "en": "MAISON ESCAMA"}, "video": "anuncio-escama.mp4", "capa": "anuncio-escama.jpg", "dur": 8.0, "abre": "loja:escama"},
     {"id": "anuncio-cauda", "titulo": {"pt-PT": "STREETTAIL", "pt-BR": "STREETTAIL", "en": "STREETTAIL"}, "video": "anuncio-cauda.mp4", "capa": "anuncio-cauda.jpg", "dur": 8.0, "abre": "loja:cauda"},
