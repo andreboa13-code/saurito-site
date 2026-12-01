@@ -10,6 +10,10 @@ A app lê `https://saurito.com/tv/lista.json` sempre que alguém abre a TV. Para
 3. Acrescentar uma linha em `lista.json` (a ordem da lista é a ordem na TV), **com `dur`** = duração em segundos:
    `ffprobe -v error -show_entries format=duration -of csv=p=0 tv/NOME.mp4`. Com `dur` em todos, a TV é um canal **ao vivo**
    (corre pelo relógio e quem liga apanha a meio). Se faltar um `dur`, a TV volta a começar do início.
+3b. **Novidades primeiro** (30/11): pôr `"novo": "AAAA-MM-DD"` (dia em que entra) nos vídeos e anúncios novos e pôr os vídeos
+   novos no TOPO da lista. Quem ainda não os viu vê-os primeiro ao ligar a TV (até 3 vídeos, do mais novo para o mais antigo;
+   anúncios novos primeiro nos intervalos) e depois entra no canal ao vivo. Deixa de contar como novo 14 dias depois.
+   Mudar a data `novo` faz o item voltar a estrear para todos. Precisa da app com o PR "TV: novo primeiro" (OTA).
 4. Juntar no `main`. O GitHub Pages publica em ~1 minuto.
 
 Anúncios (intervalos, desde 29/11): lista `anuncios` em `lista.json`. Entre cada vídeo passa 1 anúncio (rodam). Cada um tem
