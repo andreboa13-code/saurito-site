@@ -1,6 +1,6 @@
 {
   "videos": [
-    {"id": "escamas-de-cor", "titulo": {"pt-PT": "Psicodelino: Escamas de Cor", "pt-BR": "Psicodelino: Escamas de Cor", "en": "Psicodelino: Colour Scales"}, "video": "escamas-de-cor-v5.mp4", "capa": "escamas-de-cor-v5.jpg", "dur": 296.65, "novo": "2026-11-30"},
+    {"id": "escamas-de-cor", "titulo": {"pt-PT": "Psicodelino: Escamas de Cor", "pt-BR": "Psicodelino: Escamas de Cor", "en": "Psicodelino: Colour Scales"}, "video": "escamas-de-cor-v6.mp4", "capa": "escamas-de-cor-v6.jpg", "dur": 296.65, "novo": "2026-11-30"},
     {"id": "programa-do-lacerda-ep2", "titulo": {"pt-PT": "Programa do Lacerda: MC Ovão", "pt-BR": "Programa do Lacerda: MC Ovão", "en": "The Lacerda Show: MC Ovão"}, "video": "programa-do-lacerda-ep2-v5.mp4", "capa": "programa-do-lacerda-ep2-v5.jpg", "dur": 77.95},
     {"id": "lagarto-do-asfalto", "titulo": {"pt-PT": "Lagarto do Asfalto", "pt-BR": "Lagarto do Asfalto", "en": "Asphalt Lizard"}, "video": "lagarto-do-asfalto-v5.mp4", "capa": "lagarto-do-asfalto-v5.jpg", "dur": 201.53},
     {"id": "saurito-selvagem-ep1", "titulo": {"pt-PT": "Saurito Selvagem: O Camaleão", "pt-BR": "Saurito Selvagem: O Camaleão", "en": "Wild Saurito: The Chameleon"}, "video": "saurito-selvagem-ep1-v5.mp4", "capa": "saurito-selvagem-ep1-v5.jpg", "dur": 36.05, "tipo": "programa", "novo": "2026-11-30"},
