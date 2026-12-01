@@ -2,7 +2,7 @@
 
 Folhas 10x10 (100 fotogramas, 10 fps) recortadas dos vídeos Gemini em fundo magenta.
 Caixa larga pelo contorno de todos os fotogramas (os bichinhos são mais largos do que altos).
-Não se repintam por raça.
+Não se repintam por raça. Têm contorno creme de 4 px (andre 1/12: ficar visível no chão), feito por cima da folha recortada.
 
 | ficheiro | fotograma (px) | o que faz |
 |---|---|---|
