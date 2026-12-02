@@ -6,3 +6,8 @@ Folhas 10x10 (240x264 por fotograma, 10 fps) da app (AventuraFato.js), uma por r
 
 Geradas com `ferramentas/danca/folhas_danca.py` (repo passos-v2) a partir dos vídeos do Gemini, `FOLGA=1.25`.
 Se uma folha for refeita, subir `VERSAO` em AventuraFato.js.
+
+## Passeio na rua (2 dez)
+- `andar-<raça>.webp`: fato de passeio (boné, t-shirt, ténis), de perfil a andar no sítio. Ciclo 17-94.
+- `parar-<raça>.webp`: abranda, vira-se de frente (30-59) e espera (60-75).
+Usadas pela cena da rua quando o jogador anda (PasseioRua.js / RuaFundo.js na app). Mesmo script, `FOLGA=1.25`.
