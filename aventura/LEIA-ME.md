@@ -11,3 +11,7 @@ Se uma folha for refeita, subir `VERSAO` em AventuraFato.js.
 - `andar-<raça>.webp`: fato de passeio (boné, t-shirt, ténis), de perfil a andar no sítio. Ciclo 17-94.
 - `parar-<raça>.webp`: abranda, vira-se de frente (30-59) e espera (60-75).
 Usadas pela cena da rua quando o jogador anda (PasseioRua.js / RuaFundo.js na app). Mesmo script, `FOLGA=1.25`.
+
+## Velhinhos no passeio (6 dez)
+- `andar-velho-<ele|ela>-<raça>.webp` e `parar-velho-<ele|ela>-<raça>.webp`: velhinho de bengala (ele com barbicha, ela com batom) para as fases velhas.
+Gerados com `folhas_danca.py` (`FOLGA=1.25`), depois `recentrar.py` e `pintar_velho.py` (repo passos-v2, ferramentas/danca).
