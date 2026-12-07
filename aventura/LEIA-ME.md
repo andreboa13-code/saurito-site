@@ -16,3 +16,4 @@ Usadas pela cena da rua quando o jogador anda (PasseioRua.js / RuaFundo.js na ap
 - `andar-velho-<ele|ela>-<raça>.webp` e `parar-velho-<ele|ela>-<raça>.webp`: velhinho de bengala (ele com barbicha, ela com batom) para as fases velhas.
 Gerados com `folhas_danca.py` (`FOLGA=1.25`), depois `recentrar.py` e `pintar_velho.py` (repo passos-v2, ferramentas/danca).
 - `partir-velho-<ele|ela>-<raça>.webp`: o velhinho de explorador acena, vira-se e sai a andar de bengala (aventura).
+- `mochila-velho-<ele|ela>-<raça>.webp`: o velhinho chega da aventura, tira a bolsinha do bolso do colete e mostra-a (bengala sempre na mão).
