@@ -1,14 +1,15 @@
 {
   "videos": [
+    {"id": "lagartos-de-parede-cap01", "titulo": {"pt-PT": "Os Lagartos de Parede: Capítulo 1", "pt-BR": "Os Lagartos de Parede: Capítulo 1", "en": "The Wall Lizards: Chapter 1"}, "video": "lagartos-de-parede-cap01-v5.mp4", "capa": "lagartos-de-parede-cap01-v5.jpg", "dur": 54.08, "tipo": "novela"},
     {"id": "escamas-de-cor", "titulo": {"pt-PT": "Psicodelino: Escamas de Cor", "pt-BR": "Psicodelino: Escamas de Cor", "en": "Psicodelino: Colour Scales"}, "video": "escamas-de-cor-v6.mp4", "capa": "escamas-de-cor-v6.jpg", "dur": 296.65, "novo": "2026-11-30"},
-    {"id": "programa-do-lacerda-ep2", "titulo": {"pt-PT": "Programa do Lacerda: MC Ovão", "pt-BR": "Programa do Lacerda: MC Ovão", "en": "The Lacerda Show: MC Ovão"}, "video": "programa-do-lacerda-ep2-v5.mp4", "capa": "programa-do-lacerda-ep2-v5.jpg", "dur": 77.95},
+    {"id": "programa-do-lacerda-ep2", "titulo": {"pt-PT": "Programa do Lacerda: MC Ovão", "pt-BR": "Programa do Lacerda: MC Ovão", "en": "The Lacerda Show: MC Ovão"}, "video": "programa-do-lacerda-ep2-v6.mp4", "capa": "programa-do-lacerda-ep2-v6.jpg", "dur": 77.93},
     {"id": "lagarto-do-asfalto", "titulo": {"pt-PT": "Lagarto do Asfalto", "pt-BR": "Lagarto do Asfalto", "en": "Asphalt Lizard"}, "video": "lagarto-do-asfalto-v5.mp4", "capa": "lagarto-do-asfalto-v5.jpg", "dur": 201.53},
     {"id": "saurito-selvagem-ep1", "titulo": {"pt-PT": "Saurito Selvagem: O Camaleão", "pt-BR": "Saurito Selvagem: O Camaleão", "en": "Wild Saurito: The Chameleon"}, "video": "saurito-selvagem-ep1-v5.mp4", "capa": "saurito-selvagem-ep1-v5.jpg", "dur": 36.05, "tipo": "programa", "novo": "2026-11-30"},
     {"id": "rock-dos-rastros", "titulo": {"pt-PT": "Rock dos Rastos", "pt-BR": "Rock dos Rastros", "en": "Trail Rock"}, "video": "rock-dos-rastros-v5.mp4", "capa": "rock-dos-rastros-v5.jpg", "dur": 115.53},
-    {"id": "programa-do-lacerda-ep1", "titulo": {"pt-PT": "Programa do Lacerda: MC Asfalto", "pt-BR": "Programa do Lacerda: MC Asfalto", "en": "The Lacerda Show: MC Asfalto"}, "video": "programa-do-lacerda-ep1-v5.mp4", "capa": "programa-do-lacerda-ep1-v5.jpg", "dur": 84.72},
+    {"id": "programa-do-lacerda-ep1", "titulo": {"pt-PT": "Programa do Lacerda: MC Asfalto", "pt-BR": "Programa do Lacerda: MC Asfalto", "en": "The Lacerda Show: MC Asfalto"}, "video": "programa-do-lacerda-ep1-v6.mp4", "capa": "programa-do-lacerda-ep1-v6.jpg", "dur": 84.7},
     {"id": "cinema-dos-avos-gertie", "titulo": {"pt-PT": "Cinema dos Avós: Gertie, a Dinossaura", "pt-BR": "Cinema dos Avós: Gertie, a Dinossaura", "en": "Grandparents' Cinema: Gertie the Dinosaur"}, "video": "cinema-dos-avos-gertie-v5.mp4", "capa": "cinema-dos-avos-gertie-v5.jpg", "dur": 162.25, "tipo": "programa", "novo": "2026-11-30"},
     {"id": "grande-roubo-de-mosca", "titulo": {"pt-PT": "O Grande Roubo de Mosca", "pt-BR": "O Grande Roubo de Mosca", "en": "Grand Theft Fly"}, "video": "grande-roubo-de-mosca-v5.mp4", "capa": "grande-roubo-de-mosca-v5.jpg", "dur": 46.33},
-    {"id": "programa-do-lacerda-ep3", "titulo": {"pt-PT": "Programa do Lacerda: Os Rastos", "pt-BR": "Programa do Lacerda: Os Rastos", "en": "The Lacerda Show: Os Rastos"}, "video": "programa-do-lacerda-ep3-v5.mp4", "capa": "programa-do-lacerda-ep3-v5.jpg", "dur": 80.95},
+    {"id": "programa-do-lacerda-ep3", "titulo": {"pt-PT": "Programa do Lacerda: Os Rastos", "pt-BR": "Programa do Lacerda: Os Rastos", "en": "The Lacerda Show: Os Rastos"}, "video": "programa-do-lacerda-ep3-v6.mp4", "capa": "programa-do-lacerda-ep3-v6.jpg", "dur": 80.93},
     {"id": "drip-do-saurito", "titulo": {"pt-PT": "Drip do Saurito", "pt-BR": "Drip do Saurito", "en": "Saurito's Drip"}, "video": "drip-do-saurito-v5.mp4", "capa": "drip-do-saurito-v5.jpg", "dur": 103.25}
   ],
   "anuncios": [
