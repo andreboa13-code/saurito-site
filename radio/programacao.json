@@ -1,0 +1,12 @@
+{
+  "regras": { "musicasEntreIntervalos": 2, "noticiarioMinutos": 30 },
+  "noticiarios": [],
+  "spots": [
+    { "id": "spot-zig", "titulo": { "pt-PT": "ZIGANDO", "pt-BR": "ZIGANDO", "en": "ZIGANDO" }, "audio": "spot-zig.mp3", "dur": 13.17, "abre": "loja:zig" },
+    { "id": "spot-fliperama", "titulo": { "pt-PT": "Fliperama do Saurito", "pt-BR": "Fliperama do Saurito", "en": "Saurito Arcade" }, "audio": "spot-fliperama.mp3", "dur": 10.27, "abre": "fliperama" },
+    { "id": "spot-escama", "titulo": { "pt-PT": "MAISON ESCAMA", "pt-BR": "MAISON ESCAMA", "en": "MAISON ESCAMA" }, "audio": "spot-escama.mp3", "dur": 13.95, "abre": "loja:escama" },
+    { "id": "spot-cauda", "titulo": { "pt-PT": "STREETTAIL", "pt-BR": "STREETTAIL", "en": "STREETTAIL" }, "audio": "spot-cauda.mp3", "dur": 13.17, "abre": "loja:cauda" },
+    { "id": "spot-pegada", "titulo": { "pt-PT": "RASTOPATA", "pt-BR": "RASTOPATA", "en": "RASTOPATA" }, "audio": "spot-pegada.mp3", "dur": 13.17, "abre": "loja:pegada" }
+  ],
+  "musicas": []
+}
