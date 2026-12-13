@@ -8,3 +8,5 @@ Só a `festa` vai dentro da app (funciona sem internet); todas as outras vêm de
   10 por segundo, fundo magenta recortado, pele pintada por raça. O script imprime pés/topo/centro.
 - **Dança nova** = pôr as 6 folhas aqui E acrescentar a linha `MEDIDAS` em `DancaFato.js` (app). Sem a linha a app não a usa.
 - **Ao refazer uma folha, usar um nome novo** (ex. `d1b`) ou subir `VERSAO` em DancaFato.js: a app guarda as imagens pelo endereço.
+
+Salamandra (`*-salamandra.webp`, 13/12): preta mate com bolinhas amarelas na cabeça, tirada da folha verde por `ferramentas/danca/pintar_salamandra.py` (passos-v2).

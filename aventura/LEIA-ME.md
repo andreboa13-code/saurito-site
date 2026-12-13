@@ -17,3 +17,5 @@ Usadas pela cena da rua quando o jogador anda (PasseioRua.js / RuaFundo.js na ap
 Gerados com `folhas_danca.py` (`FOLGA=1.25`), depois `recentrar.py` e `pintar_velho.py` (repo passos-v2, ferramentas/danca).
 - `partir-velho-<ele|ela>-<raça>.webp`: o velhinho de explorador acena, vira-se e sai a andar de bengala (aventura).
 - `mochila-velho-<ele|ela>-<raça>.webp`: o velhinho chega da aventura, tira a bolsinha do bolso do colete e mostra-a (bengala sempre na mão).
+
+Salamandra (`*-salamandra.webp`, 13/12): preta mate com bolinhas amarelas na cabeça, tirada da folha verde por `ferramentas/danca/pintar_salamandra.py` (passos-v2).
