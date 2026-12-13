@@ -38,9 +38,9 @@ entram **spots** (intervalos) e o **noticiário**, que não se saltam. Tudo vem 
   (fliperama, campanhas, piadas) não servem: no rádio ninguém percebe o que está a passar.
 - **Noticiário / Na Mosca** (13/12): as edições passam **pela ordem da lista**, cada uma **uma vez** por pessoa, no fim da
   música que estiver a ouvir, no máximo uma a cada `noticiarioMinutos`. Episódio novo = **id novo** e ficheiro novo
-  (ex. `na-mosca-ep03`), posto no **fim** da lista. Cada episódio = tema `na-mosca-tema-v2` + diálogo (originais em
+  (ex. `na-mosca-ep03`), posto no **fim** da lista. Cada episódio = 8 s do refrão do tema (`na-mosca-tema-v2`, dos 20,5 s aos 28,5 s; andre 13/12: nunca o tema inteiro) + diálogo (originais em
   `app/radio-saurito/na-mosca/` na pasta do projeto):
-  `ffmpeg -i tema.mp3 -i episodio-NN-dialogo.mp3 -filter_complex "[0:a]aresample=44100,aformat=channel_layouts=stereo,loudnorm=I=-19:TP=-1.5:LRA=11[a];[1:a]aresample=44100,aformat=channel_layouts=stereo,loudnorm=I=-17:TP=-1.5:LRA=11[b];[a][b]acrossfade=d=1.5[o]" -map "[o]" -b:a 96k radio/na-mosca-epNN.mp3`
+  `ffmpeg -ss 20.5 -t 8 -i tema.mp3 -i episodio-NN-dialogo.mp3 -filter_complex "[0:a]aresample=44100,aformat=channel_layouts=stereo,afade=t=in:d=0.3,afade=t=out:st=6.8:d=1.2,loudnorm=I=-19:TP=-1.5:LRA=11[a];[1:a]aresample=44100,aformat=channel_layouts=stereo,loudnorm=I=-17:TP=-1.5:LRA=11[b];[a][b]acrossfade=d=0.8[o]" -map "[o]" -b:a 96k radio/na-mosca-epNN.mp3`
   (precisa da app com o PR "Na Mosca: episódios por ordem"; antes disso só passava o 1.º da lista).
 - **Músicas novas**: entram na rotação sem OTA. `id` não pode repetir o de uma música que já vem na app. `danca`:
   pulinhos, rap, funk, afro, piseiro, sertanejo, marcha, rock ou bossa. `estilo`: um dos `radio.estilo_*` da app (ou sem).
