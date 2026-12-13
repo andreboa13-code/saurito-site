@@ -33,10 +33,15 @@ entram **spots** (intervalos) e o **noticiário**, que não se saltam. Tudo vem 
 
 - **Spots**: tocam depois de cada `musicasEntreIntervalos` músicas, um de cada vez, pela ordem da lista. `abre` (opcional) faz o
   nome do spot na barra de cima virar botão: `loja:zig`, `loja:escama`, `loja:cauda`, `loja:pegada`, `fliperama`,
-  `raspadinha` ou `plus`. Os 5 primeiros são o som dos anúncios da TV (`ffmpeg -i tv/anuncio-X.mp4 -vn` + a linha de baixo).
-- **Noticiário**: só conta o **primeiro** da lista (a edição atual). Cada pessoa ouve cada edição **uma vez**, no fim da
-  música que estiver a ouvir, e no máximo um noticiário a cada `noticiarioMinutos`. Edição nova = **id novo** e ficheiro
-  novo (ex. `jornal-2026-12-14`), posta no topo da lista.
+  `raspadinha` ou `plus`. Os 4 das marcas são o som dos anúncios da TV (`ffmpeg -i tv/anuncio-X.mp4 -vn` + a linha de baixo).
+  **REGRA andre 13/12: no rádio só spots com VOZ ou letra a dizer o que se anuncia.** Anúncios da TV que são só música
+  (fliperama, campanhas, piadas) não servem: no rádio ninguém percebe o que está a passar.
+- **Noticiário / Na Mosca** (13/12): as edições passam **pela ordem da lista**, cada uma **uma vez** por pessoa, no fim da
+  música que estiver a ouvir, no máximo uma a cada `noticiarioMinutos`. Episódio novo = **id novo** e ficheiro novo
+  (ex. `na-mosca-ep03`), posto no **fim** da lista. Cada episódio = 8 s do refrão do tema (`na-mosca-tema-v2`, dos 20,5 s aos 28,5 s; andre 13/12: nunca o tema inteiro) + diálogo (originais em
+  `app/radio-saurito/na-mosca/` na pasta do projeto):
+  `ffmpeg -ss 20.5 -t 8 -i tema.mp3 -i episodio-NN-dialogo.mp3 -filter_complex "[0:a]aresample=44100,aformat=channel_layouts=stereo,afade=t=in:d=0.3,afade=t=out:st=6.8:d=1.2,loudnorm=I=-19:TP=-1.5:LRA=11[a];[1:a]aresample=44100,aformat=channel_layouts=stereo,loudnorm=I=-17:TP=-1.5:LRA=11[b];[a][b]acrossfade=d=0.8[o]" -map "[o]" -b:a 96k radio/na-mosca-epNN.mp3`
+  (precisa da app com o PR "Na Mosca: episódios por ordem"; antes disso só passava o 1.º da lista).
 - **Músicas novas**: entram na rotação sem OTA. `id` não pode repetir o de uma música que já vem na app. `danca`:
   pulinhos, rap, funk, afro, piseiro, sertanejo, marcha, rock ou bossa. `estilo`: um dos `radio.estilo_*` da app (ou sem).
 - Áudios sempre mp3 aqui na pasta `radio/` (só se aceitam https de saurito.com):
